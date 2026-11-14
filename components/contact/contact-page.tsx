@@ -55,7 +55,7 @@ export default function ContactPage({
         </Link>
       </div>
 
-      {/* <section className="border-t border-border pt-6">
+      <section className="border-t border-border pt-6">
         <h2 className="section-label mb-3">Resume</h2>
         <Link
           href={resumeUrl}
@@ -65,7 +65,7 @@ export default function ContactPage({
         >
           View CV →
         </Link>
-      </section> */}
+      </section>
     </div>
   )
 }

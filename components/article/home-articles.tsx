@@ -37,7 +37,6 @@ export const HomeArticles = ({ articles }: HomeArticlesProps) => {
           Articles
         </h1>
         <p className="max-w-xl text-base leading-7 text-muted-foreground">
-          Notes on frontend engineering, tooling, and the things I learn while building.
         </p>
       </header>
 
