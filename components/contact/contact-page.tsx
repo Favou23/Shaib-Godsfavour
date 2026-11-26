@@ -1,6 +1,6 @@
 import {
-  EMAIL_URL,
-  LINKEDIN_URL,
+    EMAIL_URL,
+    LINKEDIN_URL,
 } from '@/config/routes'
 import { MessageCircle } from 'lucide-react'
 import Link from 'next/link'
