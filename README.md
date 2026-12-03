@@ -56,11 +56,12 @@ After signing in, manage **Projects**, **Articles**, and **Site Settings** from 
 ### Deploy on Vercel
 
 1. Import the GitHub repo in Vercel
-2. Add the same env vars (`DATABASE_URL`, `PAYLOAD_SECRET`) and set `NEXT_PUBLIC_SITE_URL` to `https://shaib-godsfavour-five.vercel.app`
-3. Deploy
-4. Visit `/admin` on the production URL
+2. Create a **public** Blob store in the project's **Storage** tab and connect it to Production (and Preview/Development if needed). Ensure `BLOB_READ_WRITE_TOKEN` is added to the connected environment.
+3. Add the same environment variables (`DATABASE_URL`, `PAYLOAD_SECRET`) and set `NEXT_PUBLIC_SITE_URL` to `https://shaib-godsfavour-five.vercel.app`. Keep `DATABASE_URL` pointed at Neon.
+4. Deploy
+5. Visit `/admin` on the production URL and test an upload in the Media collection.
 
-> Media uploads to disk will not persist on Vercel. Use external image URLs for now, or add blob storage later.
+Payload stores Media uploads in Vercel Blob. The Payload adapter is configured for direct client uploads to avoid Vercel's server upload-size limit. Without `BLOB_READ_WRITE_TOKEN`, the adapter falls back to local disk storage, which does not persist on Vercel.
 
 ### Google Search Console
 
