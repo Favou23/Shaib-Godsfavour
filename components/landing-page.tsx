@@ -1,6 +1,6 @@
 'use client'
 
-import Articles from './article/articles'
+// import Articles from './article/articles'
 import Experience from './experience'
 import FeatureProject from './featured-project'
 import { CONTACT_URL, PROJECT_URL } from '@/config/routes'
@@ -73,7 +73,7 @@ export default function LandingPage({
 
       <FeatureProject projects={projects} />
       <Experience experience={experience} limit={1} highlightLimit={2} showViewMore />
-      <Articles articles={articles} />
+      {/* <Articles articles={articles} /> */}
     </div>
   )
 }
