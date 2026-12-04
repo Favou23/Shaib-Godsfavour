@@ -63,7 +63,7 @@ export default function ContactPage({
           rel="noopener noreferrer"
           className="soft-link text-[0.95rem]"
         >
-          View CV →
+          View Resume →
         </Link>
       </section>
     </div>

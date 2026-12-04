@@ -19,9 +19,6 @@ export default function ExperienceLanding({
   return (
     <div className="space-y-12">
       <header className="space-y-3">
-        <Link href="/" className="soft-link text-sm">
-          ← home
-        </Link>
         <h1 className="font-display text-3xl font-bold tracking-tight text-highlight sm:text-5xl">
           Experience
         </h1>
@@ -37,7 +34,7 @@ export default function ExperienceLanding({
             rel="noopener noreferrer"
             className="soft-link text-sm"
           >
-            Download CV →
+            Download Resume →
           </Link>
         </p>
       </header>
