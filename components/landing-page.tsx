@@ -24,7 +24,7 @@ type LandingPageProps = {
 
 export default function LandingPage({
   projects,
-  articles,
+  // articles,
   about = defaultAbout,
   experience = [],
   whatsappUrl = '',
